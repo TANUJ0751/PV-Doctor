@@ -12,6 +12,7 @@ df['Date'] = pd.to_datetime(df['Date'], dayfirst=False)
 
 #Date Filters
 st.title("Performance Ration Evalutation")
+st.caption("Created by Tanuj Jain | [Website](https://tanujs.in) | [GitHub](https://github.com/TANUJ0751) | [LinkedIn](https://www.linkedin.com/in/tanujjainprofile)")
 
 start_date = st.date_input("Start Date", df['Date'].min().date())
 end_date = st.date_input("End Date", df['Date'].max().date())
