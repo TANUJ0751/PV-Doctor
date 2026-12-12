@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 276" width="960" height="276" role="img" aria-labelledby="title description" color="#F3FCFC">
+<title id="title">PV Doctor</title>
+<desc id="description">Compare the performance ratio with its budget. · Streamlit · Plotly · pandas</desc>
+<rect x="0" y="0" width="960" height="276" rx="18" fill="#0E303B" opacity="1"/>
+<defs><linearGradient id="wash" x1="0" x2="1" y1="0" y2=".34"><stop stop-color="#0E303B"/><stop offset="1" stop-color="#353359"/></linearGradient></defs>
+<rect x="0" y="0" width="960" height="276" rx="18" fill="url(#wash)" opacity="1"/>
+<path d="M485 275l435 -251M485 0l475 275" stroke="#E6B5F6" stroke-width="1" opacity="0.078" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M525 275l435 -251M525 0l475 275" stroke="#E6B5F6" stroke-width="1" opacity="0.078" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M565 275l435 -251M565 0l475 275" stroke="#E6B5F6" stroke-width="1" opacity="0.078" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M605 275l435 -251M605 0l475 275" stroke="#E6B5F6" stroke-width="1" opacity="0.078" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M645 275l435 -251M645 0l475 275" stroke="#E6B5F6" stroke-width="1" opacity="0.078" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M685 275l435 -251M685 0l475 275" stroke="#E6B5F6" stroke-width="1" opacity="0.078" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M725 275l435 -251M725 0l475 275" stroke="#E6B5F6" stroke-width="1" opacity="0.078" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M765 275l435 -251M765 0l475 275" stroke="#E6B5F6" stroke-width="1" opacity="0.078" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M805 275l435 -251M805 0l475 275" stroke="#E6B5F6" stroke-width="1" opacity="0.078" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M845 275l435 -251M845 0l475 275" stroke="#E6B5F6" stroke-width="1" opacity="0.078" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M885 275l435 -251M885 0l475 275" stroke="#E6B5F6" stroke-width="1" opacity="0.078" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M925 275l435 -251M925 0l475 275" stroke="#E6B5F6" stroke-width="1" opacity="0.078" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M965 275l435 -251M965 0l475 275" stroke="#E6B5F6" stroke-width="1" opacity="0.078" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<circle opacity=".35" cx="775" cy="138" r="126" stroke="#E6B5F6" fill="none" stroke-width="1"/>
+<circle opacity=".55" cx="775" cy="138" r="112" stroke="#E6B5F6" fill="#0E303B" stroke-width="1"/>
+<circle cx="851" cy="239" r="4" stroke="#E6B5F6" fill="#E6B5F6" stroke-width="1"/>
+<circle cx="669" cy="207" r="4" stroke="#E6B5F6" fill="#E6B5F6" stroke-width="1"/>
+<circle cx="747" cy="15" r="4" stroke="#E6B5F6" fill="#E6B5F6" stroke-width="1"/>
+<path d="M40 45H68" stroke="#E6B5F6" stroke-width="4" opacity="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="82" y="52" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#E6B5F6" text-anchor="start">SOLAR CURVE</text>
+<text x="40" y="139" font-family="Arial, sans-serif" font-size="65" font-weight="700" fill="#F3FCFC" text-anchor="start">PV Doctor</text>
+<text x="40" y="180" font-family="Arial, sans-serif" font-size="22" font-weight="500" fill="#DFECF1" text-anchor="start">Compare the performance ratio with its budget.</text>
+<rect x="40" y="207" width="134.2" height="39" rx="18" fill="#E6B5F6" opacity="0.13"/>
+<text x="107.1" y="233" font-family="Arial, sans-serif" font-size="19" font-weight="500" fill="#E6B5F6" text-anchor="middle">Streamlit</text>
+<rect x="184.2" y="207" width="98.80000000000001" height="39" rx="18" fill="#E6B5F6" opacity="0.13"/>
+<text x="233.6" y="233" font-family="Arial, sans-serif" font-size="19" font-weight="500" fill="#E6B5F6" text-anchor="middle">Plotly</text>
+<rect x="293.0" y="207" width="98.80000000000001" height="39" rx="18" fill="#E6B5F6" opacity="0.13"/>
+<text x="342.4" y="233" font-family="Arial, sans-serif" font-size="19" font-weight="500" fill="#E6B5F6" text-anchor="middle">pandas</text>
+<g transform="translate(646 49) scale(0.99)">
+<path d="M5 34H255" stroke="#F3FCFC" stroke-width="1" opacity="0.22" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M5 62H255" stroke="#F3FCFC" stroke-width="1" opacity="0.22" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M5 90H255" stroke="#F3FCFC" stroke-width="1" opacity="0.22" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M5 118H255" stroke="#F3FCFC" stroke-width="1" opacity="0.22" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M5 146H255" stroke="#F3FCFC" stroke-width="1" opacity="0.22" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M5.0 76.1 6.6 78.7 8.2 71.4 9.7 83.8 11.3 82.6 12.9 105.1 14.5 128.5 16.1 141.0 17.7 129.4 19.2 120.0 20.8 80.7 22.4 57.6 24.0 35.6 25.6 34.0 27.2 41.1 28.7 77.1 30.3 88.1 31.9 113.3 33.5 113.1 35.1 102.8 36.6 76.0 38.2 101.4 39.8 84.1 41.4 85.7 43.0 80.7 44.6 91.0 46.1 46.8 47.7 77.0 49.3 94.8 50.9 101.2 52.5 87.8 54.1 93.3 55.6 78.5 57.2 68.7 58.8 53.6 60.4 61.1 62.0 83.8 63.5 86.3 65.1 80.5 66.7 99.8 68.3 97.9 69.9 80.1 71.5 84.1 73.0 81.7 74.6 67.7 76.2 65.7 77.8 78.5 79.4 75.4 80.9 77.4 82.5 94.8 84.1 89.9 85.7 84.9 87.3 82.7 88.9 75.7 90.4 57.2 92.0 85.8 93.6 87.0 95.2 113.4 96.8 127.9 98.4 125.1 99.9 102.6 101.5 91.7 103.1 66.0 104.7 51.1 106.3 80.3 107.8 85.9 109.4 96.4 111.0 80.3 112.6 88.1 114.2 89.1 115.8 94.5 117.3 89.9 118.9 105.4 120.5 97.0 122.1 79.1 123.7 68.0 125.3 75.0 126.8 49.5 128.4 68.3 130.0 69.7 131.6 84.8 133.2 95.8 134.7 132.8 136.3 112.9 137.9 105.5 139.5 78.2 141.1 61.1 142.7 61.2 144.2 54.7 145.8 70.5 147.4 97.6 149.0 121.6 150.6 119.6 152.2 138.1 153.7 139.3 155.3 128.6 156.9 94.9 158.5 96.7 160.1 99.2 161.6 80.0 163.2 84.1 164.8 82.9 166.4 80.9 168.0 74.8 169.6 78.9 171.1 80.7 172.7 86.8 174.3 69.0 175.9 76.6 177.5 98.7 179.1 93.8 180.6 100.1 182.2 121.1 183.8 110.2 185.4 83.7 187.0 68.6 188.5 69.2 190.1 57.4 191.7 52.4 193.3 54.0 194.9 78.8 196.5 72.7 198.0 73.4 199.6 85.0 201.2 79.8 202.8 73.4 204.4 86.1 205.9 94.6 207.5 123.1 209.1 142.2 210.7 146.0 212.3 139.0 213.9 129.7 215.4 102.1 217.0 93.7 218.6 84.0 220.2 79.2 221.8 68.3 223.4 61.4 224.9 58.0 226.5 64.8 228.1 65.6 229.7 67.5 231.3 70.4 232.8 81.3 234.4 81.8 236.0 77.1 237.6 85.2 239.2 84.1 240.8 84.7 242.3 84.5 243.9 79.9 245.5 65.1 247.1 61.4 248.7 59.9 250.3 64.1 251.8 92.6 253.4 97.8 255.0 111.6V151H5Z" fill="#E6B5F6" opacity=".11"/>
+<path d="M5.0 76.1 6.6 78.7 8.2 71.4 9.7 83.8 11.3 82.6 12.9 105.1 14.5 128.5 16.1 141.0 17.7 129.4 19.2 120.0 20.8 80.7 22.4 57.6 24.0 35.6 25.6 34.0 27.2 41.1 28.7 77.1 30.3 88.1 31.9 113.3 33.5 113.1 35.1 102.8 36.6 76.0 38.2 101.4 39.8 84.1 41.4 85.7 43.0 80.7 44.6 91.0 46.1 46.8 47.7 77.0 49.3 94.8 50.9 101.2 52.5 87.8 54.1 93.3 55.6 78.5 57.2 68.7 58.8 53.6 60.4 61.1 62.0 83.8 63.5 86.3 65.1 80.5 66.7 99.8 68.3 97.9 69.9 80.1 71.5 84.1 73.0 81.7 74.6 67.7 76.2 65.7 77.8 78.5 79.4 75.4 80.9 77.4 82.5 94.8 84.1 89.9 85.7 84.9 87.3 82.7 88.9 75.7 90.4 57.2 92.0 85.8 93.6 87.0 95.2 113.4 96.8 127.9 98.4 125.1 99.9 102.6 101.5 91.7 103.1 66.0 104.7 51.1 106.3 80.3 107.8 85.9 109.4 96.4 111.0 80.3 112.6 88.1 114.2 89.1 115.8 94.5 117.3 89.9 118.9 105.4 120.5 97.0 122.1 79.1 123.7 68.0 125.3 75.0 126.8 49.5 128.4 68.3 130.0 69.7 131.6 84.8 133.2 95.8 134.7 132.8 136.3 112.9 137.9 105.5 139.5 78.2 141.1 61.1 142.7 61.2 144.2 54.7 145.8 70.5 147.4 97.6 149.0 121.6 150.6 119.6 152.2 138.1 153.7 139.3 155.3 128.6 156.9 94.9 158.5 96.7 160.1 99.2 161.6 80.0 163.2 84.1 164.8 82.9 166.4 80.9 168.0 74.8 169.6 78.9 171.1 80.7 172.7 86.8 174.3 69.0 175.9 76.6 177.5 98.7 179.1 93.8 180.6 100.1 182.2 121.1 183.8 110.2 185.4 83.7 187.0 68.6 188.5 69.2 190.1 57.4 191.7 52.4 193.3 54.0 194.9 78.8 196.5 72.7 198.0 73.4 199.6 85.0 201.2 79.8 202.8 73.4 204.4 86.1 205.9 94.6 207.5 123.1 209.1 142.2 210.7 146.0 212.3 139.0 213.9 129.7 215.4 102.1 217.0 93.7 218.6 84.0 220.2 79.2 221.8 68.3 223.4 61.4 224.9 58.0 226.5 64.8 228.1 65.6 229.7 67.5 231.3 70.4 232.8 81.3 234.4 81.8 236.0 77.1 237.6 85.2 239.2 84.1 240.8 84.7 242.3 84.5 243.9 79.9 245.5 65.1 247.1 61.4 248.7 59.9 250.3 64.1 251.8 92.6 253.4 97.8 255.0 111.6" stroke="#E6B5F6" stroke-width="2.4" opacity="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="255.0" cy="111.6" r="4" stroke="#E6B5F6" fill="#0E303B" stroke-width="2"/>
+<text x="130" y="174" font-family="monospace" font-size="11.8" font-weight="600" fill="#F3FCFC" text-anchor="middle">PR   /   30-ROW MEAN</text>
+</g>
+</svg>
